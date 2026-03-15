@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard de Usuarios</title>
+  <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+
+  <header>
+    <div class="header-inner">
+      <div class="header-title">
+        <span class="header-tag">fetch api</span>
+        <h1>Dashboard de Usuarios</h1>
+      </div>
+      <div id="estado"></div>
+    </div>
+  </header>
+
+  <main>
+    <section id="controles">
+      <input type="search" id="busqueda" placeholder="🔍  Buscar usuario...">
+      <button id="btnCargar">Cargar Usuarios</button>
+      <button id="btnLimpiar">Limpiar</button>
+    </section>
+
+    <div id="spinner" hidden>
+      <div class="spinner-ring"></div>
+      <p>⏳ Cargando datos...</p>
+    </div>
+
+    <section id="contenedor-usuarios"></section>
+
+    <p class="empty-hint" id="emptyHint">
+      Pulsa <strong>Cargar Usuarios</strong> para obtener datos de la API.
+    </p>
+  </main>
+
+  <script type="module" src="dashboard.js"></script>
+</body>
+</html>
